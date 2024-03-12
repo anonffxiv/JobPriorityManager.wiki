@@ -36,3 +36,11 @@ then it will look like this:<br>
 ![新しいビットマップ イメージ](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/646c6944-56e2-48be-921d-896a7aa5a47a)<br>
 the top row is the right-side group, and the bottom row is the left-side group. from left to right, the order of priority is lowest.<br>
 
+■notification<br>
+notify by image and sound. The image will be displayed on the notice window.<br>
+
+P1.Program Loop<br>
+a job with the same debuff will be notified with image and sound.<br>
+
+P1.Pantokrator<br>
+when it needs to be swapped, it will notify you by voice.<br>
