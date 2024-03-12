@@ -1,3 +1,9 @@
+this is an add-on that supports mechanics that process according to priorities determined by the party in The Omega Protocol (Ultimate).<br>
+various notifications are provided with images and sounds. also, voice notifications only support Japanese for now.<br>
+
+■installation<br>
+place the downloaded and unzipped JobPriorityManager folder inside the LuaMods folder.<br>
+
 ■require<br>
 1.TensorCore<br>
 2.Argus<br>
@@ -63,3 +69,5 @@ also, all jobs with the same debuff as you will be displayed in images according
 P5.delta<br>
 either near or remote, and if hello near world or hello distant world is added, you will be notified by sound.<br>
 
+P5.sigma<br>
+it will notify you by sound where to go in 8 directions.<br>
