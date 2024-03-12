@@ -1,26 +1,34 @@
 this addon manages job priorities in The Omega Protocol (Ultimate).<br>
-various notifications are provided with images and sounds. also, voice notifications only support Japanese for now.<br>
+various notifications are provided with images and sounds. also, _**sound notifications only support Japanese for now**_.<br>
 the basic mechanics strategy assumes the following URL.<br>
 [basic mechanics strategy]( https://ffxiv.link/088008)<br>
 
-■installation<br>
-place the downloaded and unzipped JobPriorityManager folder inside the LuaMods folder.<br>
+***
 
-■require<br>
+**■require**<br>
 1.TensorCore<br>
 2.Argus<br>
 
-■main window<br>
+***
+
+**■installation**<br>
+place the downloaded and unzipped JobPriorityManager folder inside the LuaMods folder.<br>
+
+***
+
+**■main window**<br>
 ![mainwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/1090a8d3-4fb6-4a40-b2ff-d0f8ded16c8f)<br>
 1.set party position button<br>
 open set party position window<br>
 2.record battle data logs check box<br>
-in order to use the feature of this add-on on the TOP, this checkbox must be checked.<br>
+_**in order to use the feature of this add-on on the TOP, this checkbox must be checked**_.<br>
 also, if this checkbox is checked, various battle data will be recorded regardless of the content.<br>
 3.show notice window check box<br>
-show notice window. if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed.<br>
+show notice window. _**if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed**_.<br>
 
-■set party position window<br>
+***
+
+**■set party position window**<br>
 ![partypositionwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/4a1356b9-3b52-46ff-97ca-6c3154bd7b3c)<br>
 1.oversampled wave cannon order check box<br>
 when this is checked, the order of oversampled wave cannon is MTSTD1D2D3D4H1H2. if not, it is H1MTSTD1D2D3D4H2.<br>
@@ -39,11 +47,15 @@ open set party position for phase2 window.<br>
 the jobs selected in this window must be in the order MTSTH1H2D1D2D3D4.<br>
 also, job duplication is not supported.<br>
 
-■phase1 pantokrator window<br>
+***
+
+**■phase1 pantokrator window**<br>
 ![pantokrator](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/b998a78c-9ac3-4741-b820-f3d4147eedae)<br>
 select the jobs for which you should check for duplicate debuffs in pantokrator.<br>
 
-■set party position for phase2 window<br>
+***
+
+**■set party position for phase2 window**<br>
 ![phase2](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/f89e7e7f-a8ee-46cc-8e53-d88abd65d123)<br>
 
 for example.<br>
@@ -61,7 +73,9 @@ then it will look like this:<br>
 ![新しいビットマップ イメージ](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/646c6944-56e2-48be-921d-896a7aa5a47a)<br>
 the top row is the right-side group, and the bottom row is the left-side group. from left to right, the order of priority is lowest.<br>
 
-■notifications<br>
+***
+
+**■notifications**<br>
 notify by image and sound. The image will be displayed on the notice window.<br>
 
 P1.program loop<br>
