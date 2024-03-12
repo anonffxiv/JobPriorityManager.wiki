@@ -42,7 +42,7 @@ then it will look like this:<br>
 ![新しいビットマップ イメージ](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/646c6944-56e2-48be-921d-896a7aa5a47a)<br>
 the top row is the right-side group, and the bottom row is the left-side group. from left to right, the order of priority is lowest.<br>
 
-■notification<br>
+■notifications<br>
 notify by image and sound. The image will be displayed on the notice window.<br>
 
 P1.program loop<br>
