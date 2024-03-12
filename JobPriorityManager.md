@@ -1,0 +1,38 @@
+■require<br>
+1.TensorCore<br>
+2.Argus<br>
+
+■main window<br>
+![mainwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/1090a8d3-4fb6-4a40-b2ff-d0f8ded16c8f)<br>
+1.set party position button<br>
+open set party position window<br>
+2.record battle data logs check box<br>
+in order to use the feature of this add-on on the TOP, this checkbox must be checked.<br>
+also, if this checkbox is checked, various battle data will be recorded regardless of the content.<br>
+3.show notice window check box<br>
+show notice window. if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed.<br>
+
+■set party position window<br>
+
+■phase1 pantokrator window<br>
+![pantokrator](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/b998a78c-9ac3-4741-b820-f3d4147eedae)<br>
+select the jobs for which you should check for duplicate debuffs in pantokrator.<br>
+
+■set party position for phase2 window<br>
+![phase2](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/f89e7e7f-a8ee-46cc-8e53-d88abd65d123)<br>
+
+for example.<br>
+![ダウンロード](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/6a3ddb10-ebd3-4c29-bd8f-7961a6b762b0)<br>
+MT=DRK,ST=PLD,H1=WHM,H2=SCH,D1=DRG,D2=NIN,D3=BRD,D4=SMN<br>
+
+left-side group : H1,MT,D1,D3<br>
+right-side group : H2,ST,D2,D4<br>
+each in descending order of priority<br>
+
+for example, if DRK and BRD have the same PlayStation marker, BRD will go to the right.<br>
+
+in this case, in this window you need to select D4, D2, ST, H2, D3, D1, MT, H1 in this order.<br>
+then it will look like this:<br>
+![新しいビットマップ イメージ](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/646c6944-56e2-48be-921d-896a7aa5a47a)<br>
+the top row is the right-side group, and the bottom row is the left-side group. from left to right, the order of priority is lowest.<br>
+
