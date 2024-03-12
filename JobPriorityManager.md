@@ -43,4 +43,4 @@ P1.Program Loop<br>
 a job with the same debuff will be notified with image and sound.<br>
 
 P1.Pantokrator<br>
-when it needs to be swapped, it will notify you by voice.<br>
+when it needs to be swapped, it will notify you by sound.<br>
