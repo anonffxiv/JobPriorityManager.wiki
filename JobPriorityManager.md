@@ -19,6 +19,23 @@ also, if this checkbox is checked, various battle data will be recorded regardle
 show notice window. if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed.<br>
 
 ■set party position window<br>
+![partypositionwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/4a1356b9-3b52-46ff-97ca-6c3154bd7b3c)<br>
+1.oversampled wave cannon order check box<br>
+when this is checked, the order of oversampled wave cannon is MTSTD1D2D3D4H1H2. if not, it is H1MTSTD1D2D3D4H2.<br>
+2.clear button<br>
+clears the currently set jobs<br>
+3.save party position button<br>
+saves the currently set jobs as the default party.<br>
+also, saved party will be automatically loaded when you start this add-on.<br>
+4.load default position.<br>
+load a saved party.<br>
+5.set jobs for P1 pantokrator button<br>
+open phase1 pantokrator window.<br>
+6.set phase2 position button<br>
+open set party position for phase2 window.<br>
+
+the jobs selected in this window must be in the order MTSTH1H2D1D2D3D4.<br>
+also, job duplication is not supported.<br>
 
 ■phase1 pantokrator window<br>
 ![pantokrator](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/b998a78c-9ac3-4741-b820-f3d4147eedae)<br>
