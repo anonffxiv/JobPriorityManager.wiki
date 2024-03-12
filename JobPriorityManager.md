@@ -39,8 +39,27 @@ the top row is the right-side group, and the bottom row is the left-side group. 
 ■notification<br>
 notify by image and sound. The image will be displayed on the notice window.<br>
 
-P1.Program Loop<br>
+P1.program loop<br>
 a job with the same debuff will be notified with image and sound.<br>
 
-P1.Pantokrator<br>
+P1.pantokrator<br>
 when it needs to be swapped, it will notify you by sound.<br>
+
+P2.party synergy<br>
+it will notify you with an image where you should be placed.<br>
+also, when the stack markers overlaps on either the left or right side,<br>
+a sound will notify you which PlayStation marker should be swapped.<br>
+
+P2-P3.intermission<br>
+a sound notification will tell you either stack or spread, and where you are, counting from the left.<br>
+
+P3.hello, world<br>
+images will notify you whether red or blue is circle or stack.<br>
+
+P3.oversampled wave cannon<br>
+either oversampled or free, also, it will notify you by sound which priority you are in.<br>
+also, all jobs with the same debuff as you will be displayed in images according to their priority.<br>
+
+P5.delta<br>
+either near or remote, and if hello near world or hello distant world is added, you will be notified by sound.<br>
+
