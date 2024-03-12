@@ -1,5 +1,7 @@
-this is an add-on that supports mechanics that process according to priorities determined by the party in The Omega Protocol (Ultimate).<br>
+this addon manages job priorities in The Omega Protocol (Ultimate).<br>
 various notifications are provided with images and sounds. also, voice notifications only support Japanese for now.<br>
+the basic mechanics strategy assumes the following URL.<br>
+[basic mechanics strategy]( https://ffxiv.link/088008)<br>
 
 ■installation<br>
 place the downloaded and unzipped JobPriorityManager folder inside the LuaMods folder.<br>
