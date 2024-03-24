@@ -107,8 +107,5 @@ P3.oversampled wave cannon<br>
 either oversampled or free, also, it will notify you by sound which priority you are in.<br>
 also, all jobs with the same debuff as you will be displayed in images according to their priority.<br>
 
-P5.delta<br>
-either near or remote, and if hello near world or hello distant world is added, you will be notified by sound.<br>
-
 P5.sigma<br>
 it will notify you by sound where to go in 8 directions.<br>
