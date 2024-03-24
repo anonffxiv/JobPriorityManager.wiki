@@ -1,7 +1,13 @@
 this addon manages job priorities in The Omega Protocol (Ultimate).<br>
-various notifications are provided with images and sounds. also, _**sound notifications only support Japanese for now**_.<br>
+various notifications are provided with images and sounds.<br>
 the basic mechanics strategy assumes the following URL.<br>
 [basic mechanics strategy]( https://ffxiv.link/088008)<br>
+
+***
+
+**■notes**<br>
+the author only knows mechanics strategies that are mainly used in Japan.<br>
+therefore, if this add-on is used by non-Japanese people, there is a possibility that incorrect voice notifications will be given.<br>
 
 ***
 
@@ -17,13 +23,15 @@ place the downloaded and unzipped JobPriorityManager folder inside the LuaMods f
 ***
 
 **■main window**<br>
-![mainwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/1090a8d3-4fb6-4a40-b2ff-d0f8ded16c8f)<br>
+![mainwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/c9c04b95-f7e4-4e96-925a-a2800eea39f8)<br>
 1.set party position button<br>
 open set party position window<br>
-2.record battle data logs check box<br>
+2.select language button<br>
+JP, Japanese voice notifications. EN, English voice notifications.<br>
+3.record battle data logs check box<br>
 _**in order to use the feature of this add-on on the TOP, this checkbox must be checked**_.<br>
 also, if this checkbox is checked, various battle data will be recorded regardless of the content.<br>
-3.show notice window check box<br>
+4.show notice window check box<br>
 show notice window. _**if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed**_.<br>
 
 ***
