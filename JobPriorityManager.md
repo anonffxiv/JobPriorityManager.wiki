@@ -114,3 +114,7 @@ also, all jobs with the same debuff as you will be displayed in images according
 
 P5.sigma<br>
 it will notify you by sound where to go in 8 directions.<br>
+
+P6<br>
+the notification changes depending on whether you are marked with a flare marker or not, whether range is marked with a flare marker or not.<br>
+this is a notification for non-range jobs<br>
