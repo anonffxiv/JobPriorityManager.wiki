@@ -33,7 +33,7 @@ _**in order to use the feature of this add-on on the TOP, this checkbox must be 
 also, if this checkbox is checked, various battle data will be recorded regardless of the content.<br>
 4.show notice window check box<br>
 show notice window. _**if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed**_.<br>
-5.timeline
+5.timeline<br>
 display the timeline.<br>
 this will only display P1, P2, P3, and P6.<br>
 this is basically a gauge representing the time until the channeling starts.<br>
