@@ -23,7 +23,7 @@ place the downloaded and unzipped JobPriorityManager folder inside the LuaMods f
 ***
 
 **■main window**<br>
-![mainwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/c9c04b95-f7e4-4e96-925a-a2800eea39f8)<br>
+![mainwindow](https://github.com/anonffxiv/JobPriorityManager/assets/161284069/d7519a28-d4df-4293-8d95-7242086e9dbc)<br>
 1.set party position button<br>
 open set party position window<br>
 2.select language button<br>
@@ -33,6 +33,11 @@ _**in order to use the feature of this add-on on the TOP, this checkbox must be 
 also, if this checkbox is checked, various battle data will be recorded regardless of the content.<br>
 4.show notice window check box<br>
 show notice window. _**if you want to receive various notifications from this add-on on TOP, you need to have the notice window displayed**_.<br>
+5.timeline
+display the timeline.<br>
+this will only display P1, P2, P3, and P6.<br>
+this is basically a gauge representing the time until the channeling starts.<br>
+laser shower, ion efflux, run: ****mi* displays the time it takes to complete its channeling.<br>
 
 ***
 
