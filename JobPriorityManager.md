@@ -36,7 +36,7 @@ show notice window. _**if you want to receive various notifications from this ad
 5.timeline<br>
 display the timeline.<br>
 this will only display P1, P2, P3, and P6.<br>
-this is basically a gauge representing the time until the channeling starts.<br>
+this is basically gauges representing the time until the channeling starts.<br>
 atomic ray, laser shower, ion efflux, run: ****mi* displays the time it takes to complete its channeling.<br>
 
 ***
