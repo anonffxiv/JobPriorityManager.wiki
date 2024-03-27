@@ -104,6 +104,7 @@ a sound will notify you which PlayStation marker should be swapped.<br>
 
 P2-P3.intermission<br>
 a sound notification will tell you either stack or spread, and where you are, counting from the left.<br>
+this is H1MTSTD1D2D3D4H2 from the left according to the priority determined by set party position window.<br>
 
 P3.hello, world<br>
 images will notify you whether red or blue is circle or stack.<br>
