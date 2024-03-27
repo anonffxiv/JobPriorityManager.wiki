@@ -117,5 +117,5 @@ P5.sigma<br>
 it will notify you by sound where to go in 8 directions.<br>
 
 P6<br>
-the notification depends on whether you are marked with a flare marker or not, whether range is marked with a flare marker or not.<br>
+the notification depends on whether you are marked with a flare marker or not, whether range job is marked with a flare marker or not.<br>
 this is a notification for non-range jobs<br>
